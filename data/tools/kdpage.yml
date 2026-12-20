@@ -1,0 +1,67 @@
+name: KDPage
+url: https://kdpage.com
+categories: [low-content, cover-design]
+tagline: >-
+  KDPage is a web-based KDP studio with 35+ deterministic non-AI puzzle engines,
+  an interior BookBuilder, and a wraparound cover designer with 300 DPI PDF exports.
+summary: >-
+  KDPage combines deterministic (non-AI) puzzle and activity book generators with an
+  interactive interior BookBuilder canvas and a KDP wraparound Cover Studio featuring
+  live spine calculation and a 2.0" x 1.2" barcode collision guard. Publishers can
+  export 300 DPI print-ready PDFs, editable PPTX files, and SVG assets, and access
+  30+ free zero-login KDP calculators and utilities directly in the browser.
+pricing:
+  model: freemium
+  from: 9.99
+  currency: USD
+  period: month
+  free_tier: true
+  annual_from: 8.25
+  refund_days: 3
+  note: >-
+    From vendor pricing page (https://kdpage.com/pricing): Free plan ($0) includes
+    5-page watermark-free PDF exports and 30+ free KDP tools. Paid plans: Starter
+    Creator $9.99/mo ($99/yr), Pro Studio $19.99/mo ($179/yr), Publisher Agency
+    $39/mo ($329/yr), and Agency Pro $79/mo ($699/yr). 3-day money-back guarantee
+    on first-time direct plans.
+price_checked_at: 2026-12-21
+features_checked_at: 2026-12-21
+platforms: [web]
+kdp:
+  outputs_kdp_files: true
+  touches_kdp_account: false
+  content_types: [low-content, puzzle, coloring, children]
+kdp_fit:
+  cover: native
+  interior: native
+  ebook: na
+  print: native
+  manual_steps:
+    - Upload the exported 300 DPI interior and wraparound cover PDFs to Amazon KDP and check them in KDP Print Previewer.
+  sources:
+    - https://kdpage.com/pricing
+    - https://kdpage.com/about
+  checked_at: 2026-12-21
+pros:
+  - 35+ deterministic, non-AI puzzle engines (Sudoku variants, Word Search, Crosswords, Codeword, Cryptogram, Nonogram, Kakuro, shaped mazes, and variety mixes) with automatic answer keys.
+  - Built-in KDP trim sizes, bleed/gutter margins, live auto-spine calculation, and barcode collision guard in one web workspace.
+  - Exports 300 DPI print-ready PDFs as well as editable PPTX and SVG files on paid plans.
+  - Includes 30+ free zero-login KDP calculators and utilities plus a free plan with 5-page watermark-free test exports.
+cons:
+  - Focused on print low-content, puzzle, activity, and coloring books rather than reflowable Kindle EPUB/novel formatting.
+  - Complex drag-and-drop cover and interior layout editing works best on desktop browsers rather than small mobile screens.
+  - Short 3-day refund window compared with 14- or 30-day policies on some competitors.
+best_for:
+  - KDP publishers creating puzzle, activity, tracing, coloring, and variety books who want interior and wraparound cover creation in one browser tool.
+not_ideal_for:
+  - Fiction or nonfiction authors who primarily need reflowable EPUB/KPF ebook formatting.
+affiliate: false
+vendor_verified: false
+status: published
+verified_at: 2026-12-21
+sources:
+  - https://kdpage.com
+  - https://kdpage.com/pricing
+  - https://kdpage.com/about
+  - https://kdpage.com/tools
+  - https://kdpage.com/refund
